@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Practica_05</string>
+    <string name="titulo">Gestión de cámara</string>
+    <string name="menu1">Lector Barras/QR</string>
+    <string name="menu2">Tomar Foto</string>
+
+    <string name="titulo1">Lector de Barras/QR</string>
+    <string name="escaner">Escanear</string>
+    <string name="res">Código leido</string>
+    <string name="id">Ingrese el id</string>
+    <string name="cantidad">Ingrese la cantidad</string>
+    <string name="descripcion">Captura descripción</string>
+    <string name="capturar">Capturar</string>
+    <string name="limpiar">Limpiar</string>
+    <string name="buscar">Buscar</string>
+
+    <string name="titulo2">Tomar Fotografía</string>
+    <string name="foto">Tomar Fotografía</string>
+
+
+</resources>
